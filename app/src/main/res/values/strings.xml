@@ -14,5 +14,21 @@
         <item>Estudio</item>
         <item>Personal</item>
         <item>Salud</item>
+        <item>Otros</item>
     </string-array>
+        <!-- ... otras strings ... -->
+        <string name="toast_descripcion_vacia">La descripción no puede estar vacía.</string>
+        <string name="toast_agregado">Elemento agregado.</string>
+        <string name="dialog_title_eliminar">Eliminar Elemento</string>
+        <string name="dialog_message_eliminar_elemento">¿Estás seguro de que quieres eliminar este
+            elemento?
+        </string>
+        <string name="dialog_button_si">Sí</string>
+        <string name="dialog_button_no">No</string>
+        <string name="toast_elemento_eliminado">Elemento eliminado.</string>
+        <string name="dialog_title_limpiar_todo">Limpiar Todo</string>
+        <string name="dialog_message_limpiar_todo">¿Estás seguro de que quieres limpiar todos los
+            elementos de la lista?
+        </string>
+        <string name="toast_lista_limpiada">Todos los elementos han sido eliminados.</string>
 </resources>
